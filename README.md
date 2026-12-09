@@ -1,7 +1,7 @@
 # Hi there 👋
 Welcome to my GitHub!
 
-I'm **Gabriel**, a passionate software developer focused on building modern, responsive and interactive web experiences.
+I'm **TataGabriel**, a passionate software developer focused on building modern, responsive and interactive web experiences.
 
 ### 🚀 About Me
 
