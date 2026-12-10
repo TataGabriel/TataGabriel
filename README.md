@@ -8,6 +8,8 @@ I'm **TataGabriel**, a passionate software developer focused on building modern,
 - 💻 Currently building web applications and learning new technologies
 - 🌱 Always exploring better ways to solve problems
 - 🤝 Open to collaborations
+- 📫 How to reach me: [  linkedin: 'https://www.linkedin.com/in/ambi-tata-tangong-gabriel-5a355b2a6',
+] | [https://tagabriel.netlify.app]
 
 ---
 
